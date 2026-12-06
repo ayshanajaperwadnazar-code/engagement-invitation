@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,7 +19,7 @@
       --ivory: #f8f1e7;
       --gold: #b69a67;
       --burgundy: #cfb57b;
-      --dark: #f5efe6;
+      --dark: #f8f3e6;
     }
 
     body {
@@ -239,7 +238,7 @@
       padding: 12px 28px;
       border: 1px solid var(--gold);
       background: #2f040d;
-      color: var(--burgundy);
+      color: var(--ivory);
       font-family: "Cormorant Garamond", serif;
       font-size: 17px;
       letter-spacing: 1px;
@@ -276,7 +275,7 @@
       z-index: 10;
       border: 1px solid var(--gold);
       background: #2f040d;
-      color: var(--burgundy);
+      color: var(--ivory);
       border-radius: 50px;
       padding: 10px 16px;
       font-family: "Cormorant Garamond", serif;
@@ -289,104 +288,101 @@
       display: block;
     }
 
-/* Golden sparkle animation */
+    /* Golden sparkle animation */
 
-.sparkle-layer {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100vh;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 20;
-}
+    .sparkle-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
 
-.sparkle {
-  position: absolute;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #af8308;
-  box-shadow:
-    0 0 6px #cb9f26,
-    0 0 14px #f4a507;
-  opacity: 0;
-  animation: sparkleTwinkle 3s ease-in-out infinite;
-}
+    .sparkle {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #af8308;
+      box-shadow:
+        0 0 6px #cb9f26,
+        0 0 14px #f4a507;
+      opacity: 0;
+      animation: sparkleTwinkle 3s ease-in-out infinite;
+    }
 
-/* Sparkle positions */
+    /* Sparkle positions */
 
-.s1 {
-  top: 15%;
-  left: 12%;
-  animation-delay: 0s;
-}
+    .s1 {
+      top: 15%;
+      left: 12%;
+      animation-delay: 0s;
+    }
 
-.s2 {
-  top: 28%;
-  right: 14%;
-  animation-delay: 1.2s;
-}
+    .s2 {
+      top: 28%;
+      right: 14%;
+      animation-delay: 1.2s;
+    }
 
-.s3 {
-  top: 45%;
-  left: 8%;
-  animation-delay: 2s;
-}
+    .s3 {
+      top: 45%;
+      left: 8%;
+      animation-delay: 2s;
+    }
 
-.s4 {
-  top: 60%;
-  right: 10%;
-  animation-delay: 0.7s;
-}
+    .s4 {
+      top: 60%;
+      right: 10%;
+      animation-delay: 0.7s;
+    }
 
-.s5 {
-  top: 75%;
-  left: 20%;
-  animation-delay: 1.8s;
-}
+    .s5 {
+      top: 75%;
+      left: 20%;
+      animation-delay: 1.8s;
+    }
 
-.s6 {
-  top: 85%;
-  right: 25%;
-  animation-delay: 2.5s;
-}
+    .s6 {
+      top: 85%;
+      right: 25%;
+      animation-delay: 2.5s;
+    }
 
-.s7 {
-  top: 35%;
-  left: 50%;
-  animation-delay: 1.5s;
-}
+    .s7 {
+      top: 35%;
+      left: 50%;
+      animation-delay: 1.5s;
+    }
 
-.s8 {
-  top: 20%;
-  left: 75%;
-  animation-delay: 2.2s;
-}
+    .s8 {
+      top: 20%;
+      left: 75%;
+      animation-delay: 2.2s;
+    }
 
-/* Soft twinkling */
+    /* Soft twinkling */
 
-@keyframes sparkleTwinkle {
-  0%, 100% {
-    opacity: 0;
-    transform: scale(0.4);
-  }
+    @keyframes sparkleTwinkle {
+      0%, 100% {
+        opacity: 0;
+        transform: scale(0.4);
+      }
 
-  50% {
-    opacity: 0.85;
-    transform: scale(1.4);
-  }
-}
+      50% {
+        opacity: 0.85;
+        transform: scale(1.4);
+      }
+    }
 
-/* Respect reduced-motion settings */
+    /* Respect reduced-motion settings */
 
-@media (prefers-reduced-motion: reduce) {
-  .sparkle {
-    animation: none;
-    opacity: 0.25;
-  }
-}
-
+    @media (prefers-reduced-motion: reduce) {
+      .sparkle {
+        animation: none;
+        opacity: 0.25;
+      }
+    }
 
     /* MOBILE */
 
@@ -411,87 +407,80 @@
         margin-top: 30%;
       }
     }
-     
-/* COUNTDOWN DESIGN */
 
+    /* COUNTDOWN DESIGN */
 
-.countdown-section {
-  margin: 25px 0;
-  text-align: center;
-}
+    .countdown-section {
+      margin: 25px 0;
+      text-align: center;
+    }
 
-.countdown-heading {
-  font-size: 11px;
-  letter-spacing: 2px;
-  color: #a88b5b;
-  margin-bottom: 15px;
-}
+    .countdown-heading {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #a88b5b;
+      margin-bottom: 15px;
+    }
 
-.countdown {
-  display: flex;
-  justify-content: center;
-  gap: 6px;
-}
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+    }
 
-.countdown-item {
-  width: 60px;
-  padding: 12px 3px;
-  border: 1px solid #b69a67;
-  background: #f8f1e7;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
+    .countdown-item {
+      width: 60px;
+      padding: 12px 3px;
+      border: 1px solid #b69a67;
+      background: #f8f1e7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
 
-.countdown-item span {
-  font-size: 27px;
-  color: #702d40;
-  font-weight: 600;
-}
+    .countdown-item span {
+      font-size: 27px;
+      color: #702d40;
+      font-weight: 600;
+    }
 
-.countdown-item small {
-  font-size: 10px;
-  color: #a88b5b;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
+    .countdown-item small {
+      font-size: 10px;
+      color: #a88b5b;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
 
-.countdown-message {
-  margin-top: 15px;
-  font-size: 17px;
-  font-style: italic;
-  color: #49342e;
-}
+    .countdown-message {
+      margin-top: 15px;
+      font-size: 17px;
+      font-style: italic;
+      color: #49342e;
+    }
 
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 18px;
+      padding: 10px 26px;
+      border: 1px solid #b69a67;
+      border-radius: 40px;
+      background: #f8f1e7;
+      color: #702d40;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 17px;
+      letter-spacing: 1px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
 
-.map-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  margin-top: 18px;
-  padding: 10px 26px;
-
-  border: 1px solid #b69a67;
-  border-radius: 40px;
-
-  background: #f8f1e7;
-  color: #702d40;
-
-  font-family: "Cormorant Garamond", serif;
-  font-size: 17px;
-  letter-spacing: 1px;
-  text-decoration: none;
-
-  cursor: pointer;
-  transition: 0.3s ease;
-}
-
-.map-btn:hover {
-  background: #702d40;
-  color: #f8f1e7;
-  border-color: #702d40;
-}
+    .map-btn:hover {
+      background: #702d40;
+      color: #f8f1e7;
+      border-color: #702d40;
+    }
 
     @media (prefers-reduced-motion: reduce) {
       .cover {
@@ -509,14 +498,14 @@
       <!-- INSIDE INVITATION -->
       <section class="inside">
         <div class="sparkle-layer" aria-hidden="true">
-            <span class="sparkle s1"></span>
-            <span class="sparkle s2"></span>
-            <span class="sparkle s3"></span>
-            <span class="sparkle s4"></span>
-            <span class="sparkle s5"></span>
-            <span class="sparkle s6"></span>
-            <span class="sparkle s7"></span>
-            <span class="sparkle s8"></span>
+          <span class="sparkle s1"></span>
+          <span class="sparkle s2"></span>
+          <span class="sparkle s3"></span>
+          <span class="sparkle s4"></span>
+          <span class="sparkle s5"></span>
+          <span class="sparkle s6"></span>
+          <span class="sparkle s7"></span>
+          <span class="sparkle s8"></span>
         </div>
 
         <div class="inside-background"></div>
@@ -543,7 +532,7 @@
 
           <div class="names">Junaid</div>
 
-          <div class="ampersand">&</div>
+          <div class="ampersand">&amp;</div>
 
           <div class="names">Afiya</div>
 
@@ -555,77 +544,68 @@
 
           <div class="divider"></div>
 
-          
           <div class="details">
 
             <strong>Wednesday</strong>
             16 December 2026
 
             <strong style="margin-top: 12px;">
-                6:30 PM onwards
+              6:30 PM onwards
             </strong>
 
             <div class="divider"></div>
 
             <strong>WinTouch Palm Meadows</strong>
-                Alampady Manya Road, Ullody , Kasaragod                    
+            Alampady Manya Road, Ullody, Kasaragod
 
-           
-                <!-- ADD BUTTON HERE -->
-
-
-
-          
             <a
-  href="https://www.google.com/maps/search/?api=1&query=WinTouch+Palm+Meadows%2C+Alampady+Manya+Road%2C+Ullody%2C+Kasaragod"
-  class="map-btn"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  View Location
-</a>
+              href="https://www.google.com/maps/search/?api=1&query=WinTouch+Palm+Meadows%2C+Alampady+Manya+Road%2C+Ullody%2C+Kasaragod"
+              class="map-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Location
+            </a>
 
-         </div>
- 
-         
-<div class="countdown-section">
+          </div>
 
-  <div class="divider"></div>
+          <div class="countdown-section">
 
-  <p class="countdown-heading">
-    COUNTING DOWN TO OUR SPECIAL DAY
-  </p>
+            <div class="divider"></div>
 
-  <div class="countdown" id="countdown">
+            <p class="countdown-heading">
+              COUNTING DOWN TO OUR SPECIAL DAY
+            </p>
 
-    <div class="countdown-item">
-      <span id="days">00</span>
-      <small>Days</small>
-    </div>
+            <div class="countdown" id="countdown">
 
-    <div class="countdown-item">
-      <span id="hours">00</span>
-      <small>Hours</small>
-    </div>
+              <div class="countdown-item">
+                <span id="days">00</span>
+                <small>Days</small>
+              </div>
 
-    <div class="countdown-item">
-      <span id="minutes">00</span>
-      <small>Minutes</small>
-    </div>
+              <div class="countdown-item">
+                <span id="hours">00</span>
+                <small>Hours</small>
+              </div>
 
-    <div class="countdown-item">
-      <span id="seconds">00</span>
-      <small>Seconds</small>
-    </div>
+              <div class="countdown-item">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+              </div>
 
-  </div>
+              <div class="countdown-item">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+              </div>
 
-  <p class="countdown-message">
-    Until our beautiful beginning...
-  </p>
+            </div>
 
-</div>
+            <p class="countdown-message">
+              Until our beautiful beginning...
+            </p>
 
+          </div>
 
           <div class="family">
             With the blessings of our families<br>
@@ -663,9 +643,9 @@
           </p>
 
           <div class="cover-names">
-            Ayesha<br>
-            &<br>
-            Zayan
+            Junaid<br>
+            &amp;<br>
+            Afiya
           </div>
 
           <button class="open-button" onclick="openInvitation(event)">
@@ -687,7 +667,7 @@
 
   <!-- OPTIONAL BACKGROUND MUSIC -->
   <audio id="weddingAudio" loop>
-    <source src="music.mp4" type="audio/mpeg">
+    <source src="music.mp4" type="audio/mp4">
   </audio>
 
   <script>
@@ -728,79 +708,33 @@
         musicButton.textContent = "♫ Play Music";
       }
     }
-    // DEMO ENGAGEMENT DATE
-const engagementDate = new Date(
-  "2026-12-16T18:30:00+05:30"
-).getTime();
 
+    // Engagement date: 16 December 2026, 6:30 PM India time
+    const engagementDate = new Date("2026-12-16T18:30:00+05:30").getTime();
 
-function updateCountdown() {
-  
-const engagementDate = new Date(
-  "2026-12-16T18:30:00+05:30"
-).getTime();
+    function updateCountdown() {
+      const difference = engagementDate - Date.now();
+      const countdown = document.getElementById("countdown");
 
-function updateCountdown() {
-  const difference = engagementDate - Date.now();
+      if (difference <= 0) {
+        countdown.textContent = "Our special day has arrived! 🤍";
+        return;
+      }
 
-  if (difference <= 0) {
-    document.getElementById("countdown").innerHTML =
-      "Our special day has arrived! 🤍";
-    return;
-  }
+      const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((difference / (1000 * 60)) % 60);
+      const seconds = Math.floor((difference / 1000) % 60);
 
-  const days = Math.floor(
-    difference / (1000 * 60 * 60 * 24)
-  );
+      document.getElementById("days").textContent = String(days).padStart(2, "0");
+      document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+    }
 
-  const hours = Math.floor(
-    (difference / (1000 * 60 * 60)) % 24
-  );
-
-  const minutes = Math.floor(
-    (difference / (1000 * 60)) % 60
-  );
-
-  const seconds = Math.floor(
-    (difference / 1000) % 60
-  );
-
-  document.getElementById("days").textContent =
-    String(days).padStart(2, "0");
-
-  document.getElementById("hours").textContent = 
-    String(hours).padStart(2, "0");
-
-  document.getElementById("minutes").textContent =
-    String(minutes).padStart(2, "0");
-
-  document.getElementById("seconds").textContent =
-    String(seconds).padStart(2, "0");
-}
-
-updateCountdown();
-setInterval(updateCountdown, 1000);
-
-
-  document.getElementById("days").textContent =
-    String(days).padStart(2, "0");
-
-  document.getElementById("hours").textContent =
-    String(hours).padStart(2, "0");
-
-  document.getElementById("minutes").textContent =
-    String(minutes).padStart(2, "0");
-
-  document.getElementById("seconds").textContent =
-    String(seconds).padStart(2, "0");
-}
-
-updateCountdown();
-setInterval(updateCountdown, 1000);
-
-
-</script>
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
 
 </body>
 </html>
-s
